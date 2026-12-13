@@ -5,7 +5,7 @@ simulator (`modbus-energy`), which is [Part 1, Factory Sim Energy (Meters + Driv
 
 Energy meters and a drive with the vendors' own register maps. Energy monitoring and drive data over Modbus.
 
-The package adds 2 devices, 13 device subscriptions, 3 data flows and 1 screen to your tenant, bound to the device gateway the
+The package adds 2 devices, 4 data flows and 1 screen to your tenant, bound to the device gateway the
 [Factory Simulation Suite](https://marketplace.fuuz.com/apps/factory-simulation-suite) installs and pairs as `sims-gateway`.
 
 ## Install
@@ -17,7 +17,7 @@ The package adds 2 devices, 13 device subscriptions, 3 data flows and 1 screen t
 3. Pair the gateway once: open http://localhost:5990, sign in with your Fuuz email, password and domain, pick your
    tenant, keep the suggested gateway user email and click **Create/Log in user**. It pairs as `sims-gateway`.
 4. Install this package into the same tenant from the Fuuz Marketplace, or import
-   [Plant Sim Energy (Meters + Drive)@1.1.2.fuuz](Plant%20Sim%20Energy%20(Meters%20+%20Drive)@1.1.2.fuuz) from this repo.
+   [Plant Sim Energy (Meters + Drive)@1.1.3.fuuz](Plant%20Sim%20Energy%20(Meters%20+%20Drive)@1.1.3.fuuz) from this repo.
 5. Give yourself the **Plant Simulators** role, then open **Energy Dashboard**. The simulator's own page (from the launch panel) walks
    through the same steps under **Connect to Fuuz**.
 
@@ -26,9 +26,8 @@ The package adds 2 devices, 13 device subscriptions, 3 data flows and 1 screen t
 - Devices: simsEnergyMsb1, simsEnergyDrive
 - Screens: Plant Sim Energy Dashboard
 - Routes: Energy Dashboard
-- Data flows: simsDeviceDashboard, simsNativeSeed, simsEnergyMsb1Live
+- Data flows: simsDeviceDashboard, simsNativeSeed, simsEnergyMsb1Live, simsEnergySubscriptions
 - Roles: Plant Simulators
-- Device subscriptions: 13
 
-Version 1.1.2. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
+Version 1.1.3. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
 and training, not for production use.
